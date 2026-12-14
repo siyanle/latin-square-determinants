@@ -1,0 +1,2 @@
+2650b94445d8184174c23f3d67731ed2c2f925cdb60fe24c7eca0c711b23ba28  latin-squares-v1.pdf
+cece6d989a67fae68a8f1bb3bcde0ef74c169963be32cfc6bc7868fb280a9289  verification-v1.zip

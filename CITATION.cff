@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "Please cite the accompanying preprint when using these results or certificates."
+title: "数值拉丁方的最小非零行列式——奇数阶与偶数阶的统一分类"
+type: software
+version: "1"
+authors:
+  - family-names: "沈"
+    given-names: "川"
+    email: "2542899172@qq.com"
+preferred-citation:
+  type: unpublished
+  title: "数值拉丁方的最小非零行列式——奇数阶与偶数阶的统一分类"
+  authors:
+    - family-names: "沈"
+      given-names: "川"
+      email: "2542899172@qq.com"
+  year: 2026
+  version: "1"
+  notes: "Chinese preprint with computational certificates."
